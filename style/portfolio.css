@@ -11,7 +11,7 @@
 }
 
 .logo h1{
-    font-size: 45;
+    font-size: 45px;
     font-weight: 800;
 
 }
@@ -24,16 +24,20 @@
     background-color: #FD6E0A;
     border: none;
     border-radius: 5px;
-    padding: 10px 30px;
+    padding: 15px 35px;
     color: #FFFFFF;
     font-size: 20px;
     font-weight: 600;
+    cursor: pointer;
 
 }
 
 /* main style */
 header{
     background-color: #FFF8F3;
+    background: url("../images/developer.png"), url("../images/header_bg.png");
+        background-position: top left, bottom right;
+        background-repeat: no-repeat;
     padding-top: 51px;
 }
 
@@ -60,4 +64,46 @@ nav .menu li a{
     color: #474747;
     text-decoration: none;
 
+}
+
+
+#banner{
+    /* border: 1px solid blue; */
+        margin: 46px 38px 0 230px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    
+    }
+
+#banner .banner-content{
+    max-width: 585px;
+}
+
+#banner .banner-content h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+
+}
+
+#banner .banner-content h1{
+    font-size: 85px;
+    color: #181818;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#banner .banner-content p{
+    font-size: 18px;
+    line-height: 30px;
+    color: #757575;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#banner .banner-image img{
+    max-width: 585px;
+    vertical-align: middle;
 }
